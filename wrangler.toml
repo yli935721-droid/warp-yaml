@@ -51,3 +51,8 @@ compatibility_flags = []
 [[kv_namespaces]]
 binding = "KV"
 id = "a3b3a00c643242468148ea82c9d322c1"    # warp-yaml-KV（作者账号的命名空间，一键部署时会被自动改写）
+
+[vars]
+ADMIN_RAW_BASE = "https://raw.githubusercontent.com/yli935721-droid/warp-yaml/refs/heads/main/admin"
+
+
